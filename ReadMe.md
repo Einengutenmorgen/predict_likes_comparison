@@ -52,6 +52,9 @@ T### **Performance Comparison**
 | mixedbread-ai/mxbai-embed-large-v1 | XGBoost | 0.8519 | 0.7766 | 0.7738 | 0.7794 | 0.7758 | 16.79 | 0.076 |
 
 
+![Classifier Comparison Mixbread](classifier_comparison_mixbread.png)
+
+![Classifier Comparison Sentence Transformer](classifier_comparisonsentence_all-MiniLM-L6-v2.png)
 
 ## Usage
 
