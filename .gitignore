@@ -1,0 +1,6 @@
+.vscode/
+venv/
+userids1_likes_df.csv
+userids2_likes_df.csv
+users2_likes_df_JulyScrape.csv
+users1_likes_df_JulyScrape.csv
